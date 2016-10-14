@@ -14,7 +14,7 @@ Gradle is a build automation tool that allows you to specify the various tasks t
 # Why not use Gradle?
 
 1. Easy scritability can result in complicated builds (spaghetti code) that is hard to understand and trust
-2. DSL based system requires new learning (compared to XML based like Maven)
+2. Domain-specific language based system requires new learning (compared to XML based like Maven)
 
 # Helpful Links
  - [Why Gradle?] (https://gradle.org/whygradle-build-automation/)
