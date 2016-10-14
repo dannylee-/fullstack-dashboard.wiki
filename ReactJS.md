@@ -1,7 +1,7 @@
 [ReactJS](https://facebook.github.io/react/)
 
 ## What is ReactJS?
-React is a JavaScript library for creating user interfaces.
+React is a JavaScript library for creating user interfaces. It is particularly suited for building large applications with data that changes over time. 
 
 ## Why use it?
 
