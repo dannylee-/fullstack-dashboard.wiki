@@ -4,7 +4,7 @@ React is a JavaScript library for creating user interfaces. It is particularly s
 ## Main Features
 
 #### Simple
-Simply express how your app should look at any given point in time, and React will automatically manage all UI updates when your underlying data changes.
+Simply express how your app should look like at any given point in time, and React will automatically manage all UI updates when your underlying data changes.
 
 #### Declarative
 When the data changes, React conceptually hits the "refresh" button, and knows to only update the changed parts.
