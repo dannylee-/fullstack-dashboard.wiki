@@ -16,3 +16,4 @@ React is all about building reusable components. In fact, with React the only th
 
 ## Useful Links
 https://facebook.github.io/react/
+https://docs.google.com/presentation/d/1cVI48zT1cVBQjShvYwrkHnULNaoaUmnNJIZFhsYifms/edit#slide=id.p
