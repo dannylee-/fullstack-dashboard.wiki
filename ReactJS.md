@@ -15,5 +15,5 @@ When the data changes, React conceptually hits the "refresh" button, and knows t
 React is all about building reusable components. In fact, with React the only thing you do is build components. Since they're so encapsulated, components make code reuse, testing, and separation of concerns easy
 
 ## Useful Links
-https://facebook.github.io/react/
-https://docs.google.com/presentation/d/1cVI48zT1cVBQjShvYwrkHnULNaoaUmnNJIZFhsYifms/edit#slide=id.p
+[ReactJS](https://facebook.github.io/react/)
+[Appian Intro to React](https://docs.google.com/presentation/d/1cVI48zT1cVBQjShvYwrkHnULNaoaUmnNJIZFhsYifms/edit#slide=id.p)
