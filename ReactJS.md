@@ -27,7 +27,7 @@ React is all about building reusable components. In fact, with React the only th
 ## Useful Links
 [ReactJS](https://facebook.github.io/react/)
 
-[React for Dummys](http://blog.andrewray.me/reactjs-for-stupid-people/)
+[React for Dummies](http://blog.andrewray.me/reactjs-for-stupid-people/)
 
 [Appian: Introduction to React](https://docs.google.com/presentation/d/1cVI48zT1cVBQjShvYwrkHnULNaoaUmnNJIZFhsYifms/edit#slide=id.p)
 
