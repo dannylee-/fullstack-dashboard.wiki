@@ -4,6 +4,7 @@
 Dashboard is a single-page web application that can be configured to contain various widgets.  Dashboard is easy to deploy using a single docker command.
 
 ## Technologies
+### [Bootstrap](Bootstrap) - Front End Look-N-Feel Framework
 ### [ReactJS](ReactJS) - Front End Javascript
 ### [NodeJS](NodeJS) - Initial page and REST server
 ### [Gradle](Gradle) - Build Tool
