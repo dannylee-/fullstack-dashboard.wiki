@@ -34,3 +34,4 @@ http://stackoverflow.com/questions/5062614/how-to-decide-when-to-use-node-js
 http://www.haneycodes.net/to-node-js-or-not-to-node-js/
 
 ## Installation
+Follow these [instructions](https://www.tutorialspoint.com/nodejs/nodejs_environment_setup.htm)
