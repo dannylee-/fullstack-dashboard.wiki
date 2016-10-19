@@ -34,4 +34,4 @@ http://stackoverflow.com/questions/5062614/how-to-decide-when-to-use-node-js
 http://www.haneycodes.net/to-node-js-or-not-to-node-js/
 
 ## Installation
-Download the installer from NodeJS' download [page](https://nodejs.org/en/download/)
+Download the installer from NodeJS' download [page](https://nodejs.org/en/download/).
