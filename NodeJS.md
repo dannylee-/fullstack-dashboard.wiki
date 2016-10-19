@@ -31,7 +31,6 @@ Does CPU-intensive work block all clients or just one?  Is there one thread per 
 ## Installation
 Download the installer from NodeJS's download [page](https://nodejs.org/en/download/).
 from the nodejs folder, install the 'express' web application framework by following these [steps](http://expressjs.com/en/starter/installing.html).
-
 Verify 'express' is installed by running `npm ls`
 
 ## Some helpful links
