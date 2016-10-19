@@ -1,3 +1,11 @@
+# Table of Contents
+1. [What is it?](#what-is-it)
+2. [When and why to use it](#when-and-why-to-use-it)
+3. [When and why *not* to use it](#when-and-why-not-to-use-it)
+4. [Open questions](#open-questions)
+5. [Some helpful links](#some-helpful-links)
+6. [Installation](#installation)
+
 ## What is it?
 
 NodeJS is a run-time Javascript platform.  It allows you to write applications very easily and quickly in a universal language.  It is primarily used to create back-end systems for a server (but NodeJS itself is *not* a server).  It also has a command line tool.
@@ -24,3 +32,5 @@ Does CPU-intensive work block all clients or just one?  Is there one thread per 
 
 http://stackoverflow.com/questions/5062614/how-to-decide-when-to-use-node-js
 http://www.haneycodes.net/to-node-js-or-not-to-node-js/
+
+## Installation
