@@ -28,10 +28,13 @@ Due to the abstraction of only using one thread per client, there are some restr
 
 Does CPU-intensive work block all clients or just one?  Is there one thread per client? How does NodeJS use npm?
 
+## Installation
+Download the installer from NodeJS's download [page](https://nodejs.org/en/download/).
+from the nodejs folder, install the 'express' web application framework by following these [steps](http://expressjs.com/en/starter/installing.html)
+Verify 'express' is installed by running `npm ls`
+
 ## Some helpful links
 
 http://stackoverflow.com/questions/5062614/how-to-decide-when-to-use-node-js
 http://www.haneycodes.net/to-node-js-or-not-to-node-js/
-
-## Installation
-Download the installer from NodeJS' download [page](https://nodejs.org/en/download/).
+http://expressjs.com/en/starter/installing.html
