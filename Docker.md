@@ -1,11 +1,11 @@
 ## Table of Contents
-1. [What is docker?](##what-is-docker?)
-2. [Why use docker?](##why-use-docker?)
-3. [Why not use docker?](##why-not-use-docker?)
-4. [Creating a Docker Image](##creating-a-docker-image)
-5. [Building the Image](##building-the-image)
+1. [What is docker?](#what-is-docker?)
+2. [Why use docker?](#why-use-docker?)
+3. [Why not use docker?](#why-not-use-docker?)
+4. [Creating a Docker Image](#creating-a-docker-image)
+5. [Building the Image](#building-the-image)
 6. [Creating the Container](#creating-the-container)
-7. [Useful Links](##useful-links)
+7. [Useful Links](#useful-links)
 
 ## What is docker?
 [Docker](https://www.docker.com/) makes running software applications on any system easy. Docker uses containers to wrap software applications so that they can be run with the docker engine on any system.
