@@ -6,6 +6,7 @@ Dashboard is a single-page web application that can be configured to contain var
 ## Technologies
 ### [Bootstrap](Bootstrap) - Front End Look-N-Feel Framework
 ### [ReactJS](ReactJS) - Front End Javascript
+### [WebPack](WebPack) - An intelligent module bundler
 ### [NodeJS](NodeJS) - Initial page and REST server
 ### [Gradle](Gradle) - Build Tool
 ### [Docker](Docker) - Deployment Tool
