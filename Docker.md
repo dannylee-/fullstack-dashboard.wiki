@@ -4,7 +4,7 @@
 3. [Why not use docker?](##why-not-use-docker?)
 4. [Creating a Docker Image](##creating-a-docker-image)
 5. [Building the Image](##building-the-image)
-6. [Creating the Container](##creating-the-container)
+6. [Creating the Container](#creating-the-container)
 7. [Useful Links](##useful-links)
 
 ## What is docker?
