@@ -1,7 +1,7 @@
-[Docker](https://www.docker.com/)
+## Table of Contents
 
 ## What is docker?
-Docker makes running software applications on any system easy. Docker uses containers to wrap software applications so that they can be run with the docker engine on any system.
+[Docker](https://www.docker.com/) makes running software applications on any system easy. Docker uses containers to wrap software applications so that they can be run with the docker engine on any system.
 
 You can think of the docker engine like a mini-VM, but instead of having all of the overhead of a traditional VM, docker containers run on the host operating system.
 
