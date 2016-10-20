@@ -17,6 +17,49 @@ You can't run a linux container on a windows machine.
 
 Docker containers are less isolated than VMs, so a virus in a container can affect the host operating system.
 
+## How to Create an Image
+### Dockerfile
+Creating an image requires a `Dockerfile` which is just a text file containing the steps that would be performed in a command line to set up the environment needed to run the application. Below are example commands to include
+
+`FROM` - sets the base image to use (`FROM java:8` uses the image for Java8)
+
+`RUN` - can be used to run a command or an executable with parameters 
+
+`CMD` - similar to `RUN` but specifies defaults (can only have 1 in Dockerfile)
+
+`EXPOSE` - the port the container is listening to at runtime
+
+`ADD` - copies files from the source (host) to the destination (container)
+
+For more commands and further information see [additional Dockerfile commands](https://docs.docker.com/engine/reference/builder/)
+
+### Building the image
+
+To build the Docker image run `docker build -t <image-name> .` from the directory the `Dockerfile` is located.
+
+The `-t` option tags the image with a name to be used in later steps.
+
+Additionally, the path to the Dockerfile can be provided as a second parameter instead of the `.` or a URL can be provided to pull an image from another location like GitHub.
+
+## Creating the Container
+
+Once the image has been built, the container can be created via 
+
+`docker run <image-name>`
+
+`-d` is a flag that can be included before the image name to run the container in the background.
+
+### Mapping ports
+
+`-p` can be used to map a host port to the port the Docker container is listening to.
+
+#### Examples
+`-p 4567:4567` means that the service listening at the container's port `4567` can be accessed via `localhost:4567`
+
+`-p 8080:4567` means that the service listening at the container's port `4567` can be accessed via `localhost:8080`
+
+
+
 ## Useful Links
 [Documentation](https://docs.docker.com/)
 
@@ -26,6 +69,11 @@ Docker containers are less isolated than VMs, so a virus in a container can affe
 
 [Forums](https://forums.docker.com/)
 
+[Dockerfile Reference](https://docs.docker.com/engine/reference/builder/)
+
+[Spark and Docker](https://sparktutorials.github.io/2015/04/14/getting-started-with-spark-and-docker.html)
+
+[Windows Port Mapping Issue](http://stackoverflow.com/questions/33814696/how-to-connect-to-a-docker-container-from-outside-the-host-same-network-windo)
 ### Notes
 
 https://docs.google.com/document/d/1cU_XRdakQ7lMFiPlaKCfAZaXwfxUGMX243xHiXMyiL8/edit
