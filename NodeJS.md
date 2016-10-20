@@ -3,8 +3,9 @@
 2. [When and why to use it](#when-and-why-to-use-it)
 3. [When and why *not* to use it](#when-and-why-not-to-use-it)
 4. [Open questions](#open-questions)
-5. [Some helpful links](#some-helpful-links)
-6. [Installation](#installation)
+5. [Installation](#installation)
+6. [Start the server](#start-the-server)
+7. [Some helpful links](#some-helpful-links)
 
 ## What is it?
 
@@ -32,6 +33,9 @@ Does CPU-intensive work block all clients or just one?  Is there one thread per 
 Download the installer from NodeJS's download [page](https://nodejs.org/en/download/).
 From the nodejs folder, install the 'express' web application framework by following these [steps](http://expressjs.com/en/starter/installing.html).
 Verify 'express' is installed by running `npm ls`
+
+##
+Run `node main.js`
 
 ## Some helpful links
 
