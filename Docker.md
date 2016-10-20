@@ -1,7 +1,7 @@
 ## Table of Contents
-1. [What is docker?](#what-is-docker?)
-2. [Why use docker?](#why-use-docker?)
-3. [Why not use docker?](#why-not-use-docker?)
+1. [What is docker?](#what-is-docker)
+2. [Why use docker?](#why-use-docker)
+3. [Why not use docker?](#why-not-use-docker)
 4. [Creating a Docker Image](#creating-a-docker-image)
 5. [Building the Image](#building-the-image)
 6. [Creating the Container](#creating-the-container)
