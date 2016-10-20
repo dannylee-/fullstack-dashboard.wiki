@@ -17,7 +17,7 @@ You can't run a linux container on a windows machine.
 
 Docker containers are less isolated than VMs, so a virus in a container can affect the host operating system.
 
-## How to Create an Image
+## Creating a Docker Image
 ### Dockerfile
 Creating an image requires a `Dockerfile` which is just a text file containing the steps that would be performed in a command line to set up the environment needed to run the application. Below are example commands to include
 
