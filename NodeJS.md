@@ -34,7 +34,7 @@ Download the installer from NodeJS's download [page](https://nodejs.org/en/downl
 From the nodejs folder, install the [express](http://expressjs.com/) web application framework by following these [steps](http://expressjs.com/en/starter/installing.html).
 Verify 'express' is installed by running `npm ls`
 
-##
+## Start the Server
 Run `node main.js`
 
 ## Some helpful links
