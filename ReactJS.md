@@ -32,3 +32,8 @@ React is all about building reusable components. In fact, with React the only th
 [Appian: Introduction to React](https://docs.google.com/presentation/d/1cVI48zT1cVBQjShvYwrkHnULNaoaUmnNJIZFhsYifms/edit#slide=id.p)
 
 [SE 202: React - Intro] (https://docs.google.com/presentation/d/13L4bZPKD969UX5sFTg_7l1W1Jxf2WlC0_dLWBhdh4b4/edit#slide=id.gc57c6fe38_0_0)
+
+Links used for Dashboad Demo
+https://www.tutorialspoint.com/reactjs/index.htm
+https://blog.yld.io/2015/06/10/getting-started-with-react-and-node-js/#.WC8QuztiOjR
+ 
